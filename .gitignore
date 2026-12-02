@@ -1,0 +1,13 @@
+# Input data (not redistributed; see data/README.md)
+data/*
+!data/README.md
+
+# R / RStudio
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+Rplots.pdf
+
+# OS
+.DS_Store

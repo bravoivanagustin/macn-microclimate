@@ -1,0 +1,9 @@
+linters: linters_with_defaults(
+    line_length_linter(150),
+    object_name_linter = NULL,
+    object_usage_linter = NULL,
+    pipe_consistency_linter = NULL,
+    pipe_continuation_linter = NULL,
+    commented_code_linter = NULL
+  )
+encoding: "UTF-8"

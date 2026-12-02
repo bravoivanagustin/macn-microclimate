@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "macn-microclimate: distributed-lag models of museum room temperature"
+abstract: >-
+  Distributed-lag regression with AR(1) errors (GLS) relating indoor
+  temperature of museum collection rooms (MACN, Buenos Aires) to outdoor
+  temperature, with rolling-origin forecast validation and an analysis of
+  insect trap captures.
+authors:
+  - given-names: "Iván Agustín"
+    family-names: Bravo
+  - given-names: "Agustín"
+    family-names: Calo
+  - given-names: "Matías"
+    family-names: Cogno
+  - given-names: "Delfina"
+    family-names: Kiss
+license: MIT
+repository-code: "https://github.com/bravoivanagustin/macn-microclimate"
+url: "https://github.com/bravoivanagustin/macn-microclimate"
+version: 0.1.0
+keywords:
+  - microclimate
+  - museum conservation
+  - distributed lag model
+  - generalized least squares
+  - time series forecasting
+  - R
